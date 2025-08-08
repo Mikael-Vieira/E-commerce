@@ -1,0 +1,533 @@
+/* Modo escuro */
+body.dark {
+  background-color: #787272; 
+  color: #ccbcbc; 
+  transition: background-color 0.5s ease, color 0.5s ease;
+}
+
+body.dark a {
+  color: #1e150f; 
+}
+
+
+
+body.dark #theme-toggle img {
+  filter: invert(0.8) brightness(1.2);
+}
+
+body.dark h1,
+body.dark h3,
+body.dark h4,
+body.dark h6 {
+  color: #e1dada; 
+}
+
+body.dark h2 {
+  color: #000000;
+}
+
+body.dark h5{
+color: #333333; 
+}
+
+body.dark main,
+body.dark header,
+body.dark footer,
+body.dark section {
+  background-color: #4d1111; 
+  color: #222222;
+  transition: background-color 0.5s ease, color 0.5s ease;
+}
+
+body.dark .btn.btn-primary {
+  color: #ffffff !important;  /* Garante que a cor do texto seja branca */
+}
+
+
+
+
+/* Estilizando o logo */
+/* LOGO */
+.logo {
+  margin-left: 20px;
+  border-radius: 50%;
+  border: 2px solid rgb(78, 0, 0);
+  box-shadow: 0 0 10px rgba(255, 77, 77, 0.6);
+  width: 50px;
+  height: 50px;
+}
+
+/* NAVBAR */
+.navbar {
+  padding-top: 10px;
+  padding-bottom: 20px;
+  background-color: #5f0101;
+}
+
+.navbar .nav-link,
+.navbar .navbar-brand {
+  color: white;
+  font-family: exile;
+}
+
+.navbar-brand {
+  font-size: 30px;
+  font-family: exile;
+  margin: 0 20px;
+}
+
+.nav-link {
+  font-size: 20px;
+}
+
+.btn-faf0e6 {
+  color: white !important; 
+  background-color: #5f0101;
+  border: 2px solid #703c3c;
+  box-shadow: 0 0 3px rgba(151, 130, 130, 0.6);
+}
+
+.btn-faf0e6:hover {
+  background-color: #703c3c;
+  color: white;
+  border-color: #703c3c;
+ 
+}
+
+
+/* CAROUSEL */
+
+
+.carousel-item img {
+  height: 60em;
+  object-fit: cover;
+  object-position: 0 80%;
+  opacity: 85%;
+}
+
+/* BOTÕES ABAIXO DO CAROUSEL */
+.botao {
+  text-align: center;
+}
+
+.btn-primary {
+  background-color: #5f0101;
+  border-color: #5f0101;
+  color: white;
+}
+
+.btn-primary:hover {
+  background-color: #703c3c;
+  border-color: #703c3c;
+  color: white;
+}
+
+/* TÍTULOS */
+.titulo3 {
+  text-align: center;
+  color: #ffffff;
+}
+
+/* ESPAÇAMENTO DOS CARDS */
+.cardss {
+  padding: 200px;
+}
+
+/* EFEITO HOVER NOS CARDS */
+.card {
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Zoom ao passar o mouse */
+.card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+}
+
+/* Mostra somente título e preço inicialmente */
+.card-text,
+.card-footer {
+  max-height: 0;
+  opacity: 0;
+  overflow: hidden;
+  transition: max-height 0.4s ease, opacity 0.4s ease;
+}
+
+/* Revela info extra ao passar o mouse */
+.card:hover .card-text,
+.card:hover .card-footer {
+  max-height: 200px;
+  opacity: 1;
+  margin-top: 10px;
+}
+
+/* Título sempre visível */
+.card-title {
+  font-size: 18px;
+  font-weight: bold;
+  color: #3a0c0c;
+  margin-bottom: 0;
+}
+
+
+.bg-secondary {
+  background-color: #400000 !important;
+}
+
+
+/* mexendo com a pagina contato */
+#form{
+  text-align: center;
+  border: 1px solid #ffffff;
+  padding: 15px; /* Espaçamento interno */
+  max-width: 500px; /* Define a largura máxima do formulário */
+  margin: 20px auto; /* Centraliza o formulário horizontalmente */  
+  border-radius: 25px;  
+  background-color: rgba(255, 255, 255, 0.5);
+}
+
+/* --- Estilos para a Imagem de Fundo --- */
+body {
+  background-color: #faf0e6;
+  margin: 0;
+  padding: 0;
+  /* Garante que o corpo ocupe 100% da altura da viewport */
+  min-height: 100vh;
+  position: relative;
+  z-index: 1; /* Conteúdo do site acima da imagem de fundo */
+}
+
+body::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;  
+  background-image: url('../img/carousel2.jpg'); /* imagem no fundo dos sites */
+  background-size: cover; /* Cobre toda a área do elemento */
+  background-position: center; 
+  background-repeat: no-repeat; /* Evita repetição da imagem */
+  z-index: -1; /* Coloca a imagem atrás do conteúdo do body */
+  opacity: 85%;
+}
+
+
+
+/* Estilziando o formulario */
+
+/* centralizando */
+#main {
+  display: flex;
+  justify-content: center; /* centraliza horizontal */
+  align-items: center;     /* centraliza vertical */
+  height: 80vh;            /* altura para centralizar verticalmente */
+}
+
+#branco{
+  color: #400000;
+}
+
+/* mudando cor do botao e circunferencia */
+form#form input[type="submit"] {
+  background-color: #5a0707; 
+  color: white;
+  border-radius: 8px;
+}
+
+form#form input[type="submit"]:hover {
+  background-color: white; 
+  color: #400000;
+}
+
+
+/* mexendo na conclusao_pedido.html */
+/* confirmação de pedido*/
+.quadro {
+  border: 2px solid #333;
+  padding: 20px;
+  background-color: #fafafa;
+  width: 450px;               
+  margin: 20px auto;  
+  border-radius: 10px; 
+} 
+
+#body_conclusao{
+  display: flex;
+  justify-content: center; /* centraliza horizontalmente */
+  align-items: center;     /* centraliza verticalmente */
+  flex-direction: column;  /* deixa os elementos em coluna, um abaixo do outro */
+}
+
+/* personalizando os botoes voltar */
+.botoes-voltar a {
+  
+  background-color: #5f0101; 
+  color: white;
+  padding: 10px 20px; 
+  margin: 5px;  /* Espaço entre os botões */
+  border-radius: 5px; 
+  text-decoration: none; /* Remove sublinhado do botao de linkagem*/
+}
+
+
+/* quando passa o mouse em cima do botao */
+.botoes-voltar a:hover {
+  background-color: #703c3c; 
+  color: #faf0e6;          
+}
+
+
+
+/* RESPONSIVO */
+@media (max-width: 768px) {
+.navbar .navbar-brand {
+    font-size: 24px;
+}
+
+.navbar .nav-link {
+    font-size: 18px;
+}
+
+  .carousel-item img {
+    height: 20em;
+  }
+
+  .cardss {
+    padding: 20px;
+  }
+
+  .card {
+    width: 90%;
+  }
+}
+  
+/* Tamanho das fotos nos cards */
+.card {
+  height: 100%;
+  min-height: 440px; /* altura mínima igual para todos */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.card-img-top {
+  width: 100%;
+  height: 300px;
+  object-fit: cover; /* garante corte proporcional e mantém o card organizado */
+}
+
+/* Carrinho  */
+*{margin: 0;padding: 0;-webkit-font-smoothing: antialiased;-webkit-text-shadow: rgba(0,0,0,.01) 0 0 1px;text-shadow: rgba(0,0,0,.01) 0 0 1px}body{font-family: 'Rubik', sans-serif;font-size: 14px;font-weight: 400;background: #E0E0E0;color: #000000}ul{list-style: none;margin-bottom: 0px}.button{display: inline-block;background: #5a0707;border-radius: 5px;height: 48px;-webkit-transition: all 200ms ease;-moz-transition: all 200ms ease;-ms-transition: all 200ms ease;-o-transition: all 200ms ease;transition: all 200ms ease}.button a{display: block;font-size: 18px;font-weight: 400;line-height: 48px;color: #FFFFFF;padding-left: 35px;padding-right: 35px}.button:hover{opacity: 0.8}.cart_section{width: 100%;padding-top: 93px;padding-bottom: 111px}.cart_title{font-size: 30px;font-weight: 500}.cart_items{margin-top: 8px}.cart_list{border: solid 1px #e8e8e8;box-shadow: 0px 1px 5px rgba(0,0,0,0.1);background-color: #fff}.cart_item{width: 100%;padding: 15px;padding-right: 46px}.cart_item_image{width: 133px;height: 133px;float: left}.cart_item_image img{max-width: 100%}.cart_item_info{width: calc(100% - 133px);float: left;padding-top: 18px}.cart_item_name{margin-left: 7.53%}.cart_item_title{font-size: 14px;font-weight: 400;color: rgba(0,0,0,0.5)}.cart_item_text{font-size: 18px;margin-top: 35px}.cart_item_text span{display: inline-block;width: 20px;height: 20px;border-radius: 50%;margin-right: 11px;-webkit-transform: translateY(4px);-moz-transform: translateY(4px);-ms-transform: translateY(4px);-o-transform: translateY(4px);transform: translateY(4px)}.cart_item_price{text-align: right}.cart_item_total{text-align: right}.order_total{width: 100%;height: 60px;margin-top: 30px;border: solid 1px #e8e8e8;box-shadow: 0px 1px 5px rgba(0,0,0,0.1);padding-right: 46px;padding-left: 15px;background-color: #fff}.order_total_title{display: inline-block;font-size: 14px;color: rgba(0,0,0,0.5);line-height: 60px}.order_total_amount{display: inline-block;font-size: 18px;font-weight: 500;margin-left: 26px;line-height: 60px}.cart_buttons{margin-top: 60px;text-align: right}.cart_button_clear{display: inline-block;border: none;font-size: 18px;font-weight: 400;line-height: 48px;color: rgba(0,0,0,0.5);background: #FFFFFF;border: solid 1px #b2b2b2;padding-left: 35px;padding-right: 35px;outline: none;cursor: pointer;margin-right: 26px}.cart_button_clear:hover{border-color: #5a0707;color: #5a0707}.cart_button_checkout{display: inline-block;border: none;font-size: 18px;font-weight: 400;line-height: 48px;color: #fff;padding-left: 35px;padding-right: 35px;outline: none;cursor: pointer;vertical-align: top;}
+
+/* botao carrinho de compras */
+#continuarcompra{
+  color: #5f0101 ;
+  text-decoration: none;
+}
+
+/*cores dos titulos*/
+#carrinhoh2{
+  color: #ffffff;
+}
+
+
+/* configurações do carrousel MDB bootstrap / depoimentos de clientes*/
+
+/* === Estilização do Carrossel de Depoimentos === */
+
+ /* Wrapper geral do carrossel */
+  #testimonialCarousel {
+    max-width: 1000px;         /* Aumenta a largura máxima */
+    width: 100%;               /* Ocupa toda a largura possível */
+    margin: 0 auto;            /* Centraliza */
+    padding: 30px 40px;        /* Espaçamento interno */
+    border-radius: 12px;       /* Cantos arredondados */
+    background-color: #f8f9fa; /* Fundo suave */
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05); /* Sombra leve */
+  }
+
+  /* Estilização da imagem do avatar */
+  #testimonialCarousel img {
+    border: 4px solid #fff;
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+  }
+
+  /* Nome do cliente */
+  #testimonialCarousel h5 {
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 8px;
+  }
+
+  /* Texto do depoimento */
+  #testimonialCarousel p {
+    font-size: 14px;
+    color: #555;
+    line-height: 1.5;
+    max-width: 800px;
+    margin: 0 auto 10px;
+  }
+
+
+  /* Botões do carrossel */
+  .carousel-control-prev-icon,
+  .carousel-control-next-icon {
+    background-color: #ddd;
+    border-radius: 50%;
+    width: 32px;
+    height: 32px;
+    background-size: 60% 60%;
+  }
+
+/* Faz com que a cor branca continue nas letras*/
+.carousel-caption h5,
+.carousel-caption p {
+  color: #ffffff !important;
+  text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.7);
+}
+.carousel-caption h5 {
+  font-size: 1.75rem; /* Aumenta o título */
+}
+
+.carousel-caption p {
+  font-size: 1.45rem; /* Aumenta o parágrafo */
+}
+
+.navbar .navbar-brand {
+  font-size: 30px;
+}
+
+.navbar .nav-link {
+  font-size: 20px;
+}
+
+/* Garante que nada altere os tamanhos nos estados hover, focus ou active */
+.navbar .navbar-brand:hover,
+.navbar .navbar-brand:focus,
+.navbar .navbar-brand:active {
+  font-size: 30px;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link:focus,
+.navbar .nav-link:active {
+  font-size: 20px;
+}
+
+
+/* configurando a pagina sobre */
+
+#loja{
+  text-align: center;
+}
+
+#body_sobre {
+  height: 100%;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+#main_sobre{
+  flex: 1;
+}
+
+#carouselExampleIndicators {
+  max-width: 600px; /* Largura máxima */
+  margin: 0 auto; /* Centraliza na página */
+}
+
+#carouselExampleIndicators img {
+  height: 400px; /* Altura das imagens */
+  object-fit: cover; /* Faz a imagem se ajustar sem distorcer */
+}
+
+
+/* configuração do carousel na descrição do produto */
+
+/* Aplica largura total e altura controlada */
+
+.conteudo-branco {
+  background-color: #fff;
+  padding: 3rem 2rem 4rem 2rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  max-width: 1200px !important;
+  margin: 0 auto;
+}
+
+.produto-container {
+  display: flex;
+  gap: 2rem;
+  justify-content: center;
+  align-items: flex-start;
+  margin-top: 2rem;
+  padding: 1rem;
+}
+
+.carousel-wrapper {
+  flex: 1 1 500px !important;
+  max-width: 600px !important;
+}
+
+/* Carousel com altura fixa */
+.meu-carousel {
+  width: 100% !important;
+  height: 300px !important;
+  border-radius: 10px !important;
+  overflow: hidden;
+  position: relative;
+}
+
+
+/* Ajuste para imagem ficar centralizada e do mesmo tamanho */
+.meu-carousel .carousel-item img {
+  max-height: 100% !important;
+  max-width: 100% !important;
+  margin: 0 auto;
+  display: block !important;
+  object-fit: contain;
+  object-position: center;
+}
+
+/*.carousel-item-next{
+  display: block !important;
+  object-fit: contain;
+  height: 400px !important;
+  width: 400% !important;
+}
+*/
+
+.carousel-item-active{
+  display: none;
+}
+
+.info-produto {
+  flex: 1 1 400px !important;
+  max-width: 500px !important;
+}
+
+#main_detalhe {
+  padding-top: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 80vh;
+}
+
+.quadro-produto {
+  max-width: 1000px;
+  width: 100%;
+  background-color: #fff;
+}
+
+.carousel-wrapper img {
+  border-radius: 10px;
+  object-fit: cover;
+  height: 350px;
+}
